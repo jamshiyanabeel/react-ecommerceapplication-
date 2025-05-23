@@ -1,0 +1,25 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    padding: 5px;
+}
+.typeOfIssue{
+
+    flex:1;
+}
+.issues{
+     border-top:1px solid black;
+}
+.reFundRelated{
+    flex:4;
+    border-left:1px solid black;
+    justify-items: center;
+   
+
+}
+button{
+    
+    color: blue;
+}

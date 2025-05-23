@@ -1,0 +1,50 @@
+.bigdummyGroup{
+  display: flex;
+  background-color: blue;
+  margin: 10px;
+}
+.Ethics{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 20px;
+}
+.Ethics img{
+  height: 400px;
+}
+.Ethics p{
+  margin: 10px;
+}
+.bigdummyCulture{
+  display: flex;
+}
+.technology{
+  display: flex;
+}
+.description{
+  flex: 1;
+  margin: 10px;
+
+}
+.image{
+ margin: 10px 20px;
+ padding: 10px 20px;
+ height: 300px;
+}
+ .bigdummyGroup h1{
+  color: yellow;
+}
+p{
+  color: white;
+}
+.button{
+  color: white;
+  background-color: blue;
+  border-radius: 5px;
+  padding: 10px 20px;
+  border-color: white;
+}
+.Ethics p {
+  color: black;
+}

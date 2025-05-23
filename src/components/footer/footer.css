@@ -1,0 +1,35 @@
+.footer{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    color: rgb(175, 160, 160);
+    margin-top: 50px;
+    padding: 50px;
+    }
+.mainfoot{
+    flex: 9;
+    display: flex;
+    /* margin: 10px; */
+    /* flex-direction: column; */
+    /* border: 1px solid white; */
+   
+    
+}
+.mainfoot div{
+    margin: 10px;
+}
+.mainfoot span{
+    color: white;
+}
+.foot{
+    flex: 2;
+    border-top: 1px solid white;
+    
+}
+.foot strong{
+    margin: 10px;
+    padding: 10px 20px;
+}
+.footmargin{
+    border-left: 1px solid white
+}
